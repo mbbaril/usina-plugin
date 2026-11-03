@@ -2,7 +2,7 @@
 
 [Português](INSTALL.md) · [Home](README.en.md) · [Manual](manual/README.en.md)
 
-The `v0.2.0-alpha.1` packages are in preparation. These are the planned manual installation steps; final contents and verification results will be confirmed in the release notes.
+The `v0.2.0-alpha.1` packages are in the [release](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.1). These are the manual installation steps; the file list and test results are in the release notes.
 
 ## Before opening
 

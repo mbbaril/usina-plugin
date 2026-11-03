@@ -4,7 +4,7 @@
 
 Escolha uma parte do instrumento para explorar. Cada seção reúne **onde fica**, **o que muda** e **um caminho para experimentar**. Você pode acompanhar pelos desenhos, pelos valores ou pelo som, conforme sua preferência. Os exemplos são convites; não existe um resultado obrigatório.
 
-**ALFA:** este guia descreve a interface em preparação. O plugin e a edição web/APK compartilham conceitos, mas podem ter recursos e apresentações diferentes. Novidades encontradas no código ainda precisam ser conferidas no release final.
+**ALFA:** este guia descreve a interface do alfa. O plugin e a edição web/APK compartilham conceitos, mas podem ter recursos e apresentações diferentes.
 
 ## Mapa das telas
 

@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Instalação](../INSTALL.md) · [Aviso do alfa](../ALPHA.md) · [Página inicial](../README.md)
 
-Guia de uso da edição plugin/Standalone em preparação para **v0.2.0-alpha.1**. Rótulos e recursos devem ser conferidos na versão distribuída. A edição web e o APK têm interfaces e percursos próprios; este manual não promete paridade entre edições.
+Guia de uso da edição plugin/Standalone da **v0.2.0-alpha.1**. Rótulos e recursos podem mudar entre versões do alfa. A edição web e o APK têm interfaces e percursos próprios; este manual não promete paridade entre edições.
 
 ## Capítulos
 

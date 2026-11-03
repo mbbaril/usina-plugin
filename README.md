@@ -1,6 +1,6 @@
 # USINA
 
-**ALFA · v0.2.0-alpha.1 em preparação**  
+**ALFA · v0.2.0-alpha.1 publicado**  
 Um sintetizador da família **Ruído**. Síntese FM, modelagem física e processamento de áudio: ondas, objetos que ressoam, ruído e gravações do que está ao redor.
 
 [English](README.en.md) · [Baixar e instalar](INSTALL.md) · [Manual](manual/README.md) · [Aviso do alfa](ALPHA.md) · [Versão web](https://lab.usina.ruido.art.br/)
@@ -23,11 +23,9 @@ Consulte o [manual](manual/README.md) para os recursos e limites desta edição.
 
 ## Baixar
 
-**Os arquivos desta versão ainda estão em preparação. Esta página não anuncia um release disponível.**
+**[Baixar o v0.2.0-alpha.1](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.1)**: abra **Assets** e escolha:
 
-Quando o release estiver publicado, abra **Releases → v0.2.0-alpha.1 → Assets** e escolha:
-
-| Seu sistema | Arquivo | Conteúdo previsto |
+| Seu sistema | Arquivo | Conteúdo |
 |---|---|---|
 | Windows 10/11, 64 bits | `Usina-0.2.0-alpha.1-windows-x64.zip` | VST3, CLAP e aplicativo Standalone |
 | Fontes correspondentes | `Usina-0.2.0-alpha.1-fontes.zip` | Código completo e instruções para construir aquela versão |
@@ -35,7 +33,7 @@ Quando o release estiver publicado, abra **Releases → v0.2.0-alpha.1 → Asset
 
 **“Source code (zip/tar.gz)” automático do GitHub é a árvore desta vitrine. Não é o pacote completo de fontes do plugin.** Baixe o anexo de fontes indicado nas notas. Ele deve acompanhar os binários da mesma versão.
 
-Linux experimental fica para uma entrega posterior e não acompanha esta edição. A confirmação dos formatos e sistemas efetivamente testados acompanha o release. Confira se sua DAW aceita o formato escolhido. **macOS ainda não é oferecido.** Para experimentar no navegador, inclusive em Mac, há o [Usina no navegador](https://lab.usina.ruido.art.br/); ele é uma edição separada, com diferenças de recursos e de acesso MIDI.
+Linux experimental fica para uma entrega posterior e não acompanha esta edição. As notas da versão listam os formatos e sistemas testados. Confira se sua DAW aceita o formato escolhido. **macOS ainda não é oferecido.** Para experimentar no navegador, inclusive em Mac, há o [Usina no navegador](https://lab.usina.ruido.art.br/); ele é uma edição separada, com diferenças de recursos e de acesso MIDI.
 
 [Instalação e solução de problemas](INSTALL.md) · [Notas da versão](releases/v0.2.0-alpha.1.md)
 

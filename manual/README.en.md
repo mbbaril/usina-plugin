@@ -2,7 +2,7 @@
 
 [Português](README.md) · [Installation](../INSTALL.en.md) · [Alpha notice](../ALPHA.md#en) · [Home](../README.en.md)
 
-User guide for the plugin/Standalone edition being prepared for **v0.2.0-alpha.1**. Features and labels require confirmation against the distributed version. The web edition and the APK have their own interfaces and workflows; this manual does not promise parity between editions.
+User guide for the plugin/Standalone edition of **v0.2.0-alpha.1**. Features and labels may change between alpha versions. The web edition and the APK have their own interfaces and workflows; this manual does not promise parity between editions.
 
 ## Chapters
 
