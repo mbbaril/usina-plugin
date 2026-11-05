@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>What's new in alpha.2 — Usina</title><link rel="stylesheet" href="../reading.css"></head>
+<body id="top"><a class="skip" href="#reading">Manual</a>
+<header class="reading-head"><div class="head-inner"><a class="reading-brand" href="../index.html">USINA<small>RUÍDO / USINA</small></a><nav aria-label="Usina"><a class="home-link" href="../index.html">Presentation</a><a href="../manual/en.html">Manual</a><a href="../install.en.html">Install</a><span class="alpha">ALFA</span></nav></div></header>
+<div class="doc-layout"><aside class="chapter-list"><p class="toc-label">ON THIS PAGE</p><nav class="toc" aria-label="ON THIS PAGE"><a href="#the-recorder-rec-tab">THE RECORDER (REC tab)</a>
+<a href="#new-rack-effects">New rack effects</a>
+<a class="toc-secondary" href="#freq-shift">FREQ SHIFT</a>
+<a class="toc-secondary" href="#comb">COMB</a>
+<a class="toc-secondary" href="#resonator">RESONATOR</a>
+<a class="toc-secondary" href="#circuito">CIRCUITO</a>
+<a class="toc-secondary" href="#corrente">CORRENTE</a>
+<a class="toc-secondary" href="#banco">BANCO</a>
+<a class="toc-secondary" href="#where-each-effect-lives">Where each effect lives</a>
+<a href="#experimental-surfaces-play-tab">Experimental surfaces (PLAY tab)</a></nav></aside>
+<main class="doc-content" id="reading"><div class="doc-meta"><span>USINA / 0.2.0-alpha.2</span><a href="../alpha.html">ALFA / ALPHA</a></div><p class="draft-banner">ALPHA · Features and file formats can change. Check the version and edition before following a workflow.</p><details class="mobile-index"><summary>Choose a topic</summary><nav class="toc" aria-label="Choose a topic"><a href="#the-recorder-rec-tab">THE RECORDER (REC tab)</a>
+<a href="#new-rack-effects">New rack effects</a>
+<a class="toc-secondary" href="#freq-shift">FREQ SHIFT</a>
+<a class="toc-secondary" href="#comb">COMB</a>
+<a class="toc-secondary" href="#resonator">RESONATOR</a>
+<a class="toc-secondary" href="#circuito">CIRCUITO</a>
+<a class="toc-secondary" href="#corrente">CORRENTE</a>
+<a class="toc-secondary" href="#banco">BANCO</a>
+<a class="toc-secondary" href="#where-each-effect-lives">Where each effect lives</a>
+<a href="#experimental-surfaces-play-tab">Experimental surfaces (PLAY tab)</a></nav></details><article class="article"><h1 id="whats-new-in-alpha.2">What's new in alpha.2</h1>
+<p><a href="novidades.html">Português</a> · <a href="en.html">Manual</a></p>
+<p>New since alpha.1: a tape recorder, six new rack effects and three experimental touch surfaces. Names in capitals are
+the ones on screen.</p>
+<h2 id="the-recorder-rec-tab">THE RECORDER (REC tab)</h2>
+<p>Four independent tapes and a fifth, MIX, that records the sum of the others.</p>
+<ul>
+<li><strong>Source:</strong> each tape records LIVE (what Usina outputs), SYNTH (the synth only), INPUT (the audio input) or MIX.</li>
+<li><strong>REC, PLAY, DUB:</strong> record, play, or record over what is on the tape (FEEDBACK sets how much of the old stays).</li>
+<li><strong>START and END:</strong> the stretch that plays. With LOOP, it repeats.</li>
+<li><strong>SPEED:</strong> from 2x down to almost stopped (1/1024x), and a full stop at the end of its travel; <strong>REV</strong> plays backwards.</li>
+<li><strong>SLEW, MOTOR, BRAKE:</strong> the tape's inertia. SLEW smooths speed changes; MOTOR is how long the tape takes to reach
+speed; BRAKE, how long it takes to stop (up to 30 s).</li>
+<li><strong>Your hand on the tape:</strong> click the tape to stop it; drag to move it; hold the button and it stays where it is.</li>
+<li><strong>Length:</strong> 30 s to 30 min per tape. Long tapes use memory: about 23 MB per stereo minute at 48 kHz.</li>
+<li><strong>RETRO:</strong> a recorder that is always listening. GUARDAR (save) keeps the last minutes; MARCA (mark) notes a moment. On by default in
+the Standalone only; in the plugin, turn it on when you want it.</li>
+<li><strong>Where the files go:</strong> exported recordings in <code>Documents\Usina\Takes</code>; a session's tapes in
+<code>Documents\Usina\Sessions</code>, back when the project is reopened.</li>
+<li><strong>In the matrix:</strong> each tape's START, END, SPEED, SLEW, MOTOR, BRAKE, FEEDBACK, LEVEL and PAN are modulation targets.</li>
+</ul>
+<h2 id="new-rack-effects">New rack effects</h2>
+<h3 id="freq-shift">FREQ SHIFT</h3>
+<p>Moves every frequency of the sound by the same amount in Hz (not in semitones). Harmonics stop being multiples of
+each other: the sound turns metallic, inharmonic. With feedback, frequencies spiral up or down.</p>
+<h3 id="comb">COMB</h3>
+<p>A comb filter tuned to a note or a frequency: the sound takes the comb's pitch. With high feedback it rings by itself;
+two extra combs (tuned at intervals) thicken the chord.</p>
+<h3 id="resonator">RESONATOR</h3>
+<p>Objects the sound sets ringing: choose the structure and the material, the tuning or the chord. The excitation (DRIVE,
+LOW CUT, HARDNESS, TRANSIENT, HIT) sets how the sound strikes them. FREEZE holds what is ringing. Good for voice,
+samples and drums.</p>
+<h3 id="circuito">CIRCUITO</h3>
+<p>A mixing desk with its outputs patched back into its inputs: four loops that play by themselves, with no input.</p>
+<ul>
+<li><strong>Each loop:</strong> GAIN (above 100 % it sings; below, it dies away), MID (the pitch it tends to sing), DELAY (the loop's
+length) and INSERT (how much of it goes through the effects inside).</li>
+<li><strong>Shared:</strong> TOPOLOGY and CROSS (how and how much the loops feed each other), DRIVE and ASYM (the saturation), FOCUS and
+TILT (each loop's filter), EXCITE (the input sound playing the loops), SPREAD, MIX and LEVEL.</li>
+<li><strong>INSIDE 1–3:</strong> three rack effects inside the loop. ON is each one's pedal; EDIT opens the effect's panel
+(&quot;&lt; CIRCUITO&quot; goes back). SWITCH sets how the pedal cuts: HARD, at once (the loop jumps); BUFFER, a 10 ms ramp.</li>
+<li><strong>In the drawing:</strong> click a loop for MUTE (red); Alt+click for SOLO (cyan).</li>
+<li><strong>The lights:</strong> CANTA (sounding, glowing with its level), QUIETO (silent, ready to sing), PRECISA (no way to sing on
+its own: raise GAIN above 100 %, use CROSS with a singing loop, or EXCITE with an input).</li>
+</ul>
+<h3 id="corrente">CORRENTE</h3>
+<p>The sound going through an old, dying electrical device: radio, oxidised contact, dry capacitors, valve, transformer,
+supply, torn speaker, motor. Each fault has its knob, in its stage's column.</p>
+<ul>
+<li><strong>AGE</strong> ages everything; <strong>DECAY</strong> ages the device while it plays; <strong>SEED</strong> picks which device; <strong>REPAIR</strong> is the
+slap on the case (hold it).</li>
+<li><strong>In the drawing:</strong> click a stage to MUTE that fault.</li>
+</ul>
+<h3 id="banco">BANCO</h3>
+<p>Band-pass filters in parallel, in three modes:</p>
+<ul>
+<li><strong>FIXED:</strong> twelve bands from 63 Hz to 10 kHz, each with its level (a fixed filter bank).</li>
+<li><strong>FREE:</strong> six band-passes with their own FREQ and level.</li>
+<li><strong>VOWEL:</strong> five formants that VOWEL moves through A, E, I, O, U: the sound speaks.</li>
+</ul>
+<p>SHIFT moves every band together (in VOWEL, the size of the mouth); Q goes from wide to singing; SPREAD spreads the
+bands in stereo. The bands, the frequencies, VOWEL and SHIFT are in the matrix.</p>
+<h3 id="where-each-effect-lives">Where each effect lives</h3>
+<p>An effect exists in one place only: choosing it in a slot (or inside CIRCUITO) takes it from where it was.</p>
+<h2 id="experimental-surfaces-play-tab">Experimental surfaces (PLAY tab)</h2>
+<p>Ways to play beyond the keyboard. They are <strong>experimental</strong>: their behaviour may change.</p>
+<ul>
+<li><strong>FITAS (ribbons):</strong> two touch ribbons. Slide to change the note; the ÍMÃ (magnet) pulls toward the scale's notes. The
+second can be NOTES (another voice) or INDEX (the first one's timbre).</li>
+<li><strong>PLACA (plate):</strong> a sheet of material. Across, the note; from the centre (dark) to the rim (bright), the timbre.
+Pressing is a strike (its force is how fast the pointer arrives); dragging while held is a bow; holding still with
+a tremble is a breath.</li>
+<li><strong>THEREMIN:</strong> through the camera. The right hand sets the pitch, the left the volume; how open the hand is changes
+the timbre. When it starts, step out of the frame for a second so it learns the background. Detection depends on the
+light and the background: calibrate where you play (RECALIBRATE).
+<ul>
+<li><strong>The camera only turns on when you ask.</strong> The picture is never recorded or sent: only the hands' numbers exist.
+A red light, &quot;CÂMERA LIGADA&quot;, shows in the footer in every tab while it is open. Closing the editor closes the
+camera. (No camera on Linux for now.)</li>
+</ul>
+</li>
+</ul>
+</article><footer class="reading-footer"><a href="#top">Back to top ↑</a><span>Use your browser's Print command to print or save as PDF.</span></footer></main></div><p class="back-note">RUÍDO · USINA / ALFA · ALPHA</p></body></html>

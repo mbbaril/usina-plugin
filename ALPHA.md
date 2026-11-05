@@ -18,6 +18,14 @@ Linux é experimental, sem garantia. O efeito VAPOR pode soar diferente da ediç
 - O Usina tem realimentação (FEEDBACK), entrada de áudio e efeitos que podem crescer muito. A guarda de saída limita os picos, mas não substitui o cuidado: comece com o volume baixo, principalmente em fones.
 - Com microfone e caixas de som no mesmo ambiente, a captura e a entrada podem microfonar.
 
+**Arquivos, memória e câmera.**
+
+- O gravador grava em `Documentos\Usina\Takes` (o que você exporta e o RETRO) e em `Documentos\Usina\Sessions` (as fitas de cada sessão). Se a sua pasta Documentos é sincronizada com a nuvem (OneDrive, por exemplo), as gravações vão junto.
+- Fitas longas usam memória: cerca de 23 MB por minuto em estéreo a 48 kHz. Uma fita de 30 minutos ocupa uns 700 MB.
+- O RETRO (o gravador que sempre escuta) vem ligado só no Standalone; no plugin, só quando você o liga.
+- A câmera (o THEREMIN) só liga quando você pede. A imagem não é gravada nem enviada: só os números das mãos existem. Uma luz vermelha, "CÂMERA LIGADA", aparece enquanto ela estiver aberta, e fechar o editor fecha a câmera. No Linux, não há câmera por enquanto.
+- As superfícies FITAS, PLACA e THEREMIN são **experimentais**: o comportamento pode mudar.
+
 **Sem garantia.** O Usina é software livre, distribuído sob a AGPL-3.0 (o conjunto, por usar o JUCE) e a GPL-3.0 (o motor). Ele é oferecido "como está", sem garantia de nenhum tipo, inclusive de funcionamento para um fim específico. Os detalhes estão nos arquivos `LICENSE` e `LICENSE.AGPL-3.0` dos pacotes.
 
 **Código-fonte.** As fontes correspondentes a esta versão estão no arquivo de fontes do release. O arquivo automático “Source code” desta vitrine não o substitui.
@@ -49,6 +57,14 @@ Linux is experimental, without warranty. VAPOR may sound different from the Wind
 
 - Usina has feedback (FEEDBACK), an audio input and effects that can grow very loud. The output guard limits the peaks, but it does not replace care: start with the volume low, especially on headphones.
 - With a microphone and speakers in the same room, capture and the input may howl.
+
+**Files, memory and camera.**
+
+- The recorder writes to `Documents\Usina\Takes` (what you export, and RETRO) and to `Documents\Usina\Sessions` (each session's tapes). If your Documents folder syncs to the cloud (OneDrive, for example), the recordings go with it.
+- Long tapes use memory: about 23 MB per stereo minute at 48 kHz. A 30-minute tape takes some 700 MB.
+- RETRO (the always-listening recorder) is on by default only in the Standalone; in the plugin, only when you turn it on.
+- The camera (THEREMIN) only turns on when you ask. The picture is never recorded or sent: only the hands' numbers exist. A red light, "CÂMERA LIGADA", shows while it is open, and closing the editor closes the camera. No camera on Linux for now.
+- The FITAS, PLACA and THEREMIN surfaces are **experimental**: their behaviour may change.
 
 **No warranty.** Usina is free software, distributed under the AGPL-3.0 (the whole, as it uses JUCE) and the GPL-3.0 (the engine). It is provided "as is", without warranty of any kind, including fitness for a particular purpose. See the `LICENSE` and `LICENSE.AGPL-3.0` files in the packages.
 

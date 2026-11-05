@@ -2,7 +2,7 @@
 
 [English](INSTALL.en.md) · [Página inicial](README.md) · [Manual](manual/README.md)
 
-Os pacotes de `v0.2.0-alpha.1` estão no [release](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.1). Estas instruções descrevem a instalação manual; a lista de arquivos e os resultados dos testes estão nas notas do release.
+Os pacotes de `v0.2.0-alpha.2` estão no [release](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.2). Estas instruções descrevem a instalação manual; a lista de arquivos e os resultados dos testes estão nas notas do release.
 
 ## Antes de abrir
 

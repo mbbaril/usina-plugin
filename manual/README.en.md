@@ -13,6 +13,7 @@ User guide for the plugin/Standalone edition of **v0.2.0-alpha.1**. Features and
 | FILTER 2, stereo, LPG and capture | [Voices, filters and capture](voices.en.md) |
 | Routes and seven patch examples | [Modulation in practice](modulation.en.md) |
 | AUX sends and global feedback | [AUX and LOOP INSERT](routing.en.md) |
+| The recorder, the new effects and the surfaces | [What's new in alpha.2](novidades.en.md) |
 
 Choose where to begin and explore at your own pace. This guide combines gestures, images and examples. Uppercase names match the controls; terms are explained as you meet them.
 

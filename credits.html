@@ -6,7 +6,7 @@
 <a href="#texto-comunitario-e-tipografia-da-previa">Texto comunitário e tipografia da prévia</a>
 <a href="#aviso-mit-reproduzido-dos-portes">Aviso MIT reproduzido dos portes</a>
 <a href="#english">English</a></nav></aside>
-<main class="doc-content" id="reading"><div class="doc-meta"><span>USINA / 0.2.0-alpha.1</span><a href="alpha.html">ALFA / ALPHA</a></div><p class="draft-banner">ALFA · Recursos e formatos podem mudar. Confira a versão e a edição antes de seguir um procedimento.</p><details class="mobile-index"><summary>Escolher um assunto</summary><nav class="toc" aria-label="Escolher um assunto"><a href="#referencias-de-ideias-e-modelos">Referências de ideias e modelos</a>
+<main class="doc-content" id="reading"><div class="doc-meta"><span>USINA / 0.2.0-alpha.2</span><a href="alpha.html">ALFA / ALPHA</a></div><p class="draft-banner">ALFA · Recursos e formatos podem mudar. Confira a versão e a edição antes de seguir um procedimento.</p><details class="mobile-index"><summary>Escolher um assunto</summary><nav class="toc" aria-label="Escolher um assunto"><a href="#referencias-de-ideias-e-modelos">Referências de ideias e modelos</a>
 <a href="#texto-comunitario-e-tipografia-da-previa">Texto comunitário e tipografia da prévia</a>
 <a href="#aviso-mit-reproduzido-dos-portes">Aviso MIT reproduzido dos portes</a>
 <a href="#english">English</a></nav></details><article class="article"><h1 id="autoria-creditos-e-licencas-credits-and-licences">Autoria, créditos e licenças / Credits and licences</h1>
@@ -48,12 +48,17 @@
 <td>GPL-3.0 · <a href="https://github.com/surge-synthesizer/sst-filters">sst-filters</a></td>
 </tr>
 <tr>
+<td>Efeito COMB, portado do efeito de comb do Surge XT (e do que ele usa: sst-filters, sst-basic-blocks, sst-waveshapers)</td>
+<td>Surge Synth Team</td>
+<td>GPL-3.0-or-later e GPL-3.0 · <a href="https://github.com/surge-synthesizer/surge">Surge XT</a></td>
+</tr>
+<tr>
 <td>Tabelas de algoritmos de seis operadores, estilo msfa</td>
 <td>Google / Raph Levien</td>
 <td>Apache-2.0 · <a href="https://github.com/google/music-synthesizer-for-android">music-synthesizer-for-android</a></td>
 </tr>
 <tr>
-<td>DSP de reverb, textura, granular, modelos de síntese e utilitários stmlib</td>
+<td>DSP de reverb, textura, granular, modelos de síntese, utilitários stmlib e o projeto da rede de 90° do FREQ SHIFT</td>
 <td>Emilie Gillet</td>
 <td>MIT · <a href="https://github.com/pichenettes/eurorack">eurorack</a>, <a href="https://github.com/pichenettes/stmlib">stmlib</a></td>
 </tr>
@@ -64,7 +69,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Os portes adaptam o código às plataformas do Usina; os avisos originais continuam aplicáveis. A convolução IR usa JUCE; nenhuma resposta de impulso é distribuída com o plugin. Os bancos DX7 selecionados para Plaits não fazem parte da distribuição pública.</p>
+<p>Os portes adaptam o código às plataformas do Usina; os avisos originais continuam aplicáveis. A convolução IR usa JUCE; nenhuma resposta de impulso é distribuída com o plugin. Os bancos de patches DX7 do macro-oscilador original não fazem parte da distribuição pública.</p>
 <h2 id="referencias-de-ideias-e-modelos">Referências de ideias e modelos</h2>
 <p>As referências abaixo informam modelos e comportamento; não significam incorporação de seu código:</p>
 <ul>
@@ -74,6 +79,9 @@
 <li>Perry Cook e Gary Scavone, STK: referência de excitação por arco.</li>
 <li>Nuke.YKT, Nuked-OPL3: referência das formas de onda de chip.</li>
 <li>ITU-R BS.1770: pico verdadeiro e loudness; T. van Waterschoot e M. Moonen: critérios de controle de realimentação acústica.</li>
+<li>NYSTHI (módulos de gravação, freeware de código fechado): modelos de uso do gravador, lidos só pelo manual.</li>
+<li>Literatura de fonética: as formantes típicas das vogais (A, E, I, O, U) usadas no BANCO.</li>
+<li>Léon Theremin (Lev Sergueievitch Termen, 1920): o instrumento que dá nome à superfície THEREMIN; a detecção pela câmera é do Usina.</li>
 </ul>
 <p>Nomes de fabricantes e projetos são citados para atribuição e referência. Não há afiliação nem endosso implícito.</p>
 <h2 id="texto-comunitario-e-tipografia-da-previa">Texto comunitário e tipografia da prévia</h2>
@@ -105,7 +113,8 @@ THE SOFTWARE.
 <p>This software is based in part on the work of the Independent JPEG Group.</p>
 <h2 id="english">English</h2>
 <p><strong>Editorial draft:</strong> the final release's complete dependency notices still require verification. This page does not replace licence texts, original headers or notices shipped with source and binaries.</p>
-<p>Usina is by Ruído. The combined distribution is AGPL-3.0; GPL-3.0 and other components retain their own terms. The table above names authors and projects. Modified ports retain upstream notices. No impulse responses or the selected Plaits DX7 patch banks are included in the public distribution. The references section credits ideas without claiming their code was copied. Third-party names imply neither affiliation nor endorsement.</p>
+<p>New in alpha.2: the COMB effect ports Surge XT's comb effect (Surge Synth Team, GPL-3.0-or-later); the FREQ SHIFT 90° network design comes from Emilie Gillet's eurorack code (MIT). Idea references, no code: the NYSTHI recording modules (closed-source freeware, read through their manual), the phonetics literature for the vowel formants, and Léon Theremin's instrument for the THEREMIN surface.</p>
+<p>Usina is by Ruído. The combined distribution is AGPL-3.0; GPL-3.0 and other components retain their own terms. The table above names authors and projects. Modified ports retain upstream notices. No impulse responses or the original macro-oscillator's DX7 patch banks are included in the public distribution. The references section credits ideas without claiming their code was copied. Third-party names imply neither affiliation nor endorsement.</p>
 <p>The landing preview's locally hosted fonts are OFL-licensed and retain their complete notices. The conduct text has separate CC BY 4.0 attribution. Full corresponding source, licence texts and required notices must accompany the release.</p>
 <p>Binary packages include <code>THIRD_PARTY_NOTICES.txt</code> with licence texts for inventoried dependencies, alongside other required notices and licences.</p>
 <p>This software is based in part on the work of the Independent JPEG Group.</p>

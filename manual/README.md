@@ -13,6 +13,7 @@ Guia de uso da edição plugin/Standalone da **v0.2.0-alpha.1**. Rótulos e recu
 | FILTER 2, estéreo, LPG e captura | [Vozes, filtros e captura](voices.md) |
 | Criar rotas e comparar sete patches | [Modulação na prática](modulation.md) |
 | Envio AUX e realimentação global | [AUX e LOOP INSERT](routing.md) |
+| O gravador, os efeitos novos e as superfícies | [Novidades do alpha.2](novidades.md) |
 
 Você escolhe por onde começar e em que ritmo explorar. Este guia combina gestos, imagens e exemplos. Os nomes em maiúsculas são os que aparecem nos controles; cada termo é explicado quando entra no caminho.
 

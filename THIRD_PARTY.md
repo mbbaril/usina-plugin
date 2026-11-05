@@ -13,11 +13,12 @@ Usina: **Ruído**. O conjunto distribuído segue a **AGPL-3.0**; os arquivos GPL
 | Motor FM / firmware Usina | Ruído, sobre Felucca | GPL-3.0 |
 | Felucca | Leo Kuroshita (Hügelton) | GPL-3.0 |
 | sst-filters | Surge Synth Team | GPL-3.0 · [sst-filters](https://github.com/surge-synthesizer/sst-filters) |
+| Efeito COMB, portado do efeito de comb do Surge XT (e do que ele usa: sst-filters, sst-basic-blocks, sst-waveshapers) | Surge Synth Team | GPL-3.0-or-later e GPL-3.0 · [Surge XT](https://github.com/surge-synthesizer/surge) |
 | Tabelas de algoritmos de seis operadores, estilo msfa | Google / Raph Levien | Apache-2.0 · [music-synthesizer-for-android](https://github.com/google/music-synthesizer-for-android) |
-| DSP de reverb, textura, granular, modelos de síntese e utilitários stmlib | Emilie Gillet | MIT · [eurorack](https://github.com/pichenettes/eurorack), [stmlib](https://github.com/pichenettes/stmlib) |
+| DSP de reverb, textura, granular, modelos de síntese, utilitários stmlib e o projeto da rede de 90° do FREQ SHIFT | Emilie Gillet | MIT · [eurorack](https://github.com/pichenettes/eurorack), [stmlib](https://github.com/pichenettes/stmlib) |
 | Modos adicionais do processador granular | Matthias Puech | MIT · [parasites](https://github.com/mqtthiqs/parasites) |
 
-Os portes adaptam o código às plataformas do Usina; os avisos originais continuam aplicáveis. A convolução IR usa JUCE; nenhuma resposta de impulso é distribuída com o plugin. Os bancos DX7 selecionados para Plaits não fazem parte da distribuição pública.
+Os portes adaptam o código às plataformas do Usina; os avisos originais continuam aplicáveis. A convolução IR usa JUCE; nenhuma resposta de impulso é distribuída com o plugin. Os bancos de patches DX7 do macro-oscilador original não fazem parte da distribuição pública.
 
 ## Referências de ideias e modelos
 
@@ -29,6 +30,9 @@ As referências abaixo informam modelos e comportamento; não significam incorpo
 - Perry Cook e Gary Scavone, STK: referência de excitação por arco.
 - Nuke.YKT, Nuked-OPL3: referência das formas de onda de chip.
 - ITU-R BS.1770: pico verdadeiro e loudness; T. van Waterschoot e M. Moonen: critérios de controle de realimentação acústica.
+- NYSTHI (módulos de gravação, freeware de código fechado): modelos de uso do gravador, lidos só pelo manual.
+- Literatura de fonética: as formantes típicas das vogais (A, E, I, O, U) usadas no BANCO.
+- Léon Theremin (Lev Sergueievitch Termen, 1920): o instrumento que dá nome à superfície THEREMIN; a detecção pela câmera é do Usina.
 
 Nomes de fabricantes e projetos são citados para atribuição e referência. Não há afiliação nem endosso implícito.
 
@@ -72,7 +76,9 @@ This software is based in part on the work of the Independent JPEG Group.
 
 **Editorial draft:** the final release's complete dependency notices still require verification. This page does not replace licence texts, original headers or notices shipped with source and binaries.
 
-Usina is by Ruído. The combined distribution is AGPL-3.0; GPL-3.0 and other components retain their own terms. The table above names authors and projects. Modified ports retain upstream notices. No impulse responses or the selected Plaits DX7 patch banks are included in the public distribution. The references section credits ideas without claiming their code was copied. Third-party names imply neither affiliation nor endorsement.
+New in alpha.2: the COMB effect ports Surge XT's comb effect (Surge Synth Team, GPL-3.0-or-later); the FREQ SHIFT 90° network design comes from Emilie Gillet's eurorack code (MIT). Idea references, no code: the NYSTHI recording modules (closed-source freeware, read through their manual), the phonetics literature for the vowel formants, and Léon Theremin's instrument for the THEREMIN surface.
+
+Usina is by Ruído. The combined distribution is AGPL-3.0; GPL-3.0 and other components retain their own terms. The table above names authors and projects. Modified ports retain upstream notices. No impulse responses or the original macro-oscillator's DX7 patch banks are included in the public distribution. The references section credits ideas without claiming their code was copied. Third-party names imply neither affiliation nor endorsement.
 
 The landing preview's locally hosted fonts are OFL-licensed and retain their complete notices. The conduct text has separate CC BY 4.0 attribution. Full corresponding source, licence texts and required notices must accompany the release.
 

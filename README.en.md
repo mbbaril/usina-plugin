@@ -1,6 +1,6 @@
 # USINA
 
-**ALPHA · v0.2.0-alpha.1 released**  
+**ALPHA · v0.2.0-alpha.2 released**  
 A synthesizer in the **Ruído** family. FM synthesis, physical modelling and audio processing: waves, resonating objects, noise and recordings of your surroundings.
 
 [Português](README.md) · [Install](INSTALL.en.md) · [Manual](manual/README.en.md) · [Alpha notice](ALPHA.md#en) · [Web edition](https://lab.usina.ruido.art.br/)
@@ -23,19 +23,19 @@ See the [manual](manual/README.en.md) for this edition's features and limits. [E
 
 ## Downloads
 
-**[Download v0.2.0-alpha.1](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.1)**: open **Assets** and choose:
+**[Download v0.2.0-alpha.2](https://github.com/mbbaril/usina-plugin/releases/tag/v0.2.0-alpha.2)**: open **Assets** and choose:
 
 | System | File | Contents |
 |---|---|---|
-| Windows 10/11, 64-bit | `Usina-0.2.0-alpha.1-windows-x64.zip` | VST3, CLAP, Standalone |
-| Corresponding source | `Usina-0.2.0-alpha.1-fontes.zip` | Complete source and instructions for building that version |
+| Windows 10/11, 64-bit | `Usina-0.2.0-alpha.2-windows-x64.zip` | VST3, CLAP, Standalone |
+| Corresponding source | `Usina-0.2.0-alpha.2-fontes.zip` | Complete source and instructions for building that version |
 | File verification | `SHA256SUMS.txt` | Checksums for the attachments |
 
 **GitHub's automatic “Source code (zip/tar.gz)” contains this showcase repository, not the plugin's complete source.** Use the source attachment named in the release notes. It must correspond to the same binary release.
 
 Experimental Linux packages are deferred and are not included in this edition. The release notes list the systems and formats tested. Check that your DAW supports your chosen format. **No macOS package is offered yet.** The separate [Usina web edition](https://lab.usina.ruido.art.br/) can be explored in a browser, including on a Mac; features and MIDI access differ.
 
-[Installation and troubleshooting](INSTALL.en.md) · [Release notes](releases/v0.2.0-alpha.1.md#en)
+[Installation and troubleshooting](INSTALL.en.md) · [Release notes](releases/v0.2.0-alpha.2.md#en)
 
 ## This is an alpha
 
